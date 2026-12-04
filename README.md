@@ -1,5 +1,6 @@
 **Senior QA Engineer** with 13 years of experience in software testing.
-I strongly believe that to test a product properly, you first need to understand it in depth.
+
+I strongly believe effective testing starts with developing a deep understanding of the product, its functionality and the problems it aims to solve.
 
 ## 🌱 Currently exploring
 
