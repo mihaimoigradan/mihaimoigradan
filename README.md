@@ -1,6 +1,4 @@
-# Hi, I'm Mihai 👋
-
-I am a **Senior QA Engineer** with 13 years of experience in software testing.
+**Senior QA Engineer** with 13 years of experience in software testing.
 I strongly believe that to test a product properly, you first need to understand it in depth.
 
 ## 🌱 Currently exploring
